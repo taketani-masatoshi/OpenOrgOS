@@ -82,6 +82,8 @@ npm run check                               # validate · demo · acme · module
 
 ## セットアップ（いちばん早い試し方）
 
+Claude Code・Codex・Cursor で開発を引き継ぐ手順: [docs/development/agent-continuity.md](docs/development/agent-continuity.md)。
+
 **Docker（推奨 · 手元で UI を試す）— 本番禁止**
 
 ```bash

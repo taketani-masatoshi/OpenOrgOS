@@ -181,6 +181,8 @@ PR · Work Order 完了前に確認:
 
 ## 7. 関連
 
+開発を Claude Code・Codex・Cursor 間で引き継ぐ場合は、[agent-continuity.md](../../docs/development/agent-continuity.md) を使う。作業の正本は Git のブランチ・コミット、GitHub Issue / PR、リポジトリ内の引継ぎファイルに置く。チャット履歴だけに次の作業を残さない。
+
 - [openorgos-engineering-constitution.md](openorgos-engineering-constitution.md) — 憲章索引（正本: `engineering/00–09`）
 - [operator-policy.md](operator-policy.md) — Operator 境界 · L0–L3
 - [agent_skill_architecture.md](agent_skill_architecture.md) — 4 層 · Skill 一覧
